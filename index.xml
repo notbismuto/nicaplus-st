@@ -1,0 +1,65 @@
+<tv">
+  <channel id="NICAPLUS+">
+    <display-name>Nica+</display-name>
+  </channel>
+    <programme start="20261114110000 -0600" stop="20261114113000 -0600" channel="TL+">
+    <title>La Séptima Puerta</title>
+  </programme>
+    <programme start="20261114120000 -0600" stop="20261114123000 -0600" channel="TL+">
+    <title>Casados con Hijos</title>
+  </programme>
+  <programme start="20261114123000 -0600" stop="20261114130000 -0600" channel="TL+">
+    <title>JR (Nicaragua)</title>
+  </programme>
+    <programme start="20261114130000 -0600" stop="20261114143000 -0600" channel="TL+">
+    <title>Bloque ChronicStereo</title>
+  </programme>
+  <programme start="20261114140000 -0600" stop="20261114143000 -0600" channel="TL+">
+    <title>Sexto sentido</title>
+  </programme>
+   <programme start="20261114143000 -0600" stop="20261114150000 -0600" channel="TL+">
+    <title>Perro Blanko</title>
+  </programme>
+  <programme start="20261114150000 -0600" stop="20261114153000 -0600" channel="TL+">
+    <title>Tari Tari</title>
+  </programme>
+  <programme start="20261114153000 -0600" stop="20261114160000 -0600" channel="TL+">
+    <title>Murder Drones</title>
+  </programme>
+  <programme start="20261114160000 -0600" stop="20261114163000 -0600" channel="TL+">
+    <title>Isekai Quartet</title>
+  </programme>
+  <programme start="20261114163000 -0600" stop="20261114170000 -0600" channel="TL+">
+    <title>My Clueless First Friend</title>
+  </programme>
+  <programme start="20261114170000 -0600" stop="20261114173000 -0600" channel="TL+">
+    <title>High Score Girl</title>
+  </programme>
+  <programme start="20261114173000 -0600" stop="20261114180000 -0600" channel="TL+">
+    <title>Azumanga Daioh</title>
+  </programme>
+  <programme start="20261114180000 -0600" stop="20261114183000 -0600" channel="TL+">
+    <title>Zombieland Saga (Revenge)</title>
+  </programme>
+  <programme start="20261114183000 -0600" stop="20261114190000 -0600" channel="TL+">
+    <title>Detective Conan</title>
+  </programme>
+  <programme start="20261114190000 -0600" stop="20261114193000 -0600" channel="TL+">
+    <title>Lucky Star</title>
+  </programme>
+  <programme start="20261114193000 -0600" stop="20261114200000 -0600" channel="TL+">
+    <title>Nichijou</title>
+  </programme>
+  <programme start="20261114200000 -0600" stop="20261114203000 -0600" channel="TL+">
+    <title>Magical Doremi</title>
+  </programme>
+  <programme start="20261114203000 -0600" stop="20261114210000 -0600" channel="TL+">
+    <title>K-ON!</title>
+  </programme>
+  <programme start="20261114210000 -0600" stop="20261114213000 -0600" channel="TL+">
+    <title>Tonikawa</title>
+  </programme>
+  <programme start="20261114213000 -0600" stop="20261114220000 -0600" channel="TL+">
+    <title>100 Novias</title>
+  </programme>
+</tv>
